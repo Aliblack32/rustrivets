@@ -9,7 +9,7 @@ Ein Pixel-Art-Spiel für Windows: Du führst einen Schrottplatz mit Werkstatt. K
 
 ### [⬇ RustAndRivets.exe herunterladen](https://github.com/Aliblack32/rustrivets/releases/latest/download/RustAndRivets.exe)
 
-Windows 10/11, 64 Bit, ca. 46 MB Download.
+Windows 10/11, 64 Bit, ca. 52 MB Download.
 
 1. **RustAndRivets.exe** starten.
    Falls Windows „Der Computer wurde durch Windows geschützt“ zeigt: **Weitere Informationen → Trotzdem ausführen**. Das kommt, weil das Spiel nicht kostenpflichtig signiert ist.
